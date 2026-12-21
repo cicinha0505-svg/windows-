@@ -260,3 +260,4 @@ jobs:
               Write-Host "Ativo: $(Get-Date -Format 'HH:mm:ss')"
               Start-Sleep -Seconds 60
           }
+
